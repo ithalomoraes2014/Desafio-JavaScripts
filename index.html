@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio JavaScripts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+
+ 
+
+
+</head>
+
+<body>
+    <div class="caixa-maior">
+        <img src="./ASSENTS/logo.gif" class="logo-primaria" />
+        <div class="caixa-segundaria">
+            <label>
+                Converter <b>de</b>
+            </label>
+            <select>
+                <option value="BRL"> R$ Real Brasileiro</option>
+            </select>
+            <label>
+                Converter <b>para</b>
+            </label>
+            <select class="currency-select">
+                <option value="dolar"> US$ Dólar Americano</option>
+                <option value="euro"> € Euro</option>
+            </select>
+
+
+            <label>
+                Valor
+            </label>
+            <input class="input-currency" type="text" placeholder="R$ 0,00" />
+            <button class="convert-button">Converter</button>
+
+
+            <section>
+                <div class="real">
+                    <img src="./ASSENTS/brasil.png" />
+                    <p class="currency" >Real</p>
+                    <p class="currency-value-to-convert" >R$ 0,00</p>
+                </div>
+                <img class="arrow" src="./ASSENTS/Arrow.png" />
+                <div class="dolar">
+                    <img  class="currency-img" src="./ASSENTS/Eua.png" />
+                    <p class="currency" id="currency-name">Dólar Americano </p>
+                    <p class="currency-value">US$ 0,00</p>
+                </div>
+            </section>
+        </div>
+
+
+
+    </div>
+
+
+    <script src="./scripts.js"></script>   
+</body>
+
+
+
+</html>
